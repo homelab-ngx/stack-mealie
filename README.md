@@ -69,6 +69,12 @@ To restore, or to move an existing install in:
 <!-- manifest:start -->
 <!-- Made from homelab-stack.json. Change the manifest, not these lines. -->
 
+Mealie self-hosted recipe manager and meal planner.
+
+## Services
+
+- [Mealie](https://mealie.io) (`mealie.service`): Self-hosted recipe manager and meal planner that imports recipes from URLs.
+
 ## Grants
 
 You approve each of these before the stack starts.
@@ -102,7 +108,7 @@ An update is kept when all of this holds, and rolled back when it does not.
 - `mealie.service` is active.
 - Port 9000 answers at `/api/app/about`.
 
-Manifest version 1.0, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
+Manifest version 1.1, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
 
 <!-- manifest:end -->
 
