@@ -1,9 +1,18 @@
 {
   "$schema": "https://homelab-ngx.com/schema/stack-1.json",
-  "version": "1.0",
+  "version": "1.1",
   "name": "mealie",
+  "description": "Mealie self-hosted recipe manager and meal planner.",
   "nixpkgs": "nixos-unstable",
-  "services": [{ "unit": "mealie.service", "package": "config.services.mealie.package" }],
+  "services": [
+    {
+      "unit": "mealie.service",
+      "label": "Mealie",
+      "description": "Self-hosted recipe manager and meal planner that imports recipes from URLs.",
+      "upstream": "https://mealie.io",
+      "package": "config.services.mealie.package"
+    }
+  ],
   "grants": {
     "routes": [{ "host": "recipes", "port": 9000 }]
   },
